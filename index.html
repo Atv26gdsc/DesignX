@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ByteBrew | Crafted for the Obsessed</title>
+    <title>CFE Ritual Cafe | Crafted for the Obsessed</title>
     <meta
       name="description"
-      content="ByteBrew is a premium coffee and food studio built around signature brews, artisan plates, and immersive atmosphere."
+      content="CFE Ritual Cafe is a premium coffee and food studio built around signature brews, artisan plates, and immersive atmosphere."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,8 +22,8 @@
 
     <header class="site-header" aria-label="Main navigation">
       <div class="nav-inner">
-        <a href="index.html" class="logo-link" aria-label="ByteBrew home">
-          <span class="logo-word">BYTEBREW</span>
+        <a href="index.html" class="logo-link" aria-label="CFE Ritual Cafe home">
+          <span class="logo-word">CFE RITUAL</span>
         </a>
 
         <nav class="nav-links" aria-label="Primary">
@@ -60,8 +60,6 @@
       </ul>
     </aside>
 
-    <canvas class="particle-canvas" aria-hidden="true"></canvas>
-
     <div id="smooth-wrapper">
       <div id="smooth-content">
         <main id="main-content">
@@ -74,24 +72,13 @@
               <rect width="100%" height="100%" filter="url(#noiseFilter)" opacity="0.35"></rect>
             </svg>
             <div class="hero-atmosphere" data-speed="0.8" aria-hidden="true"></div>
-            <div class="decor-3d" aria-hidden="true">
-              <div class="cafe-cup">
-                <span class="cup-body"></span>
-                <span class="cup-handle"></span>
-                <span class="cup-plate"></span>
-                <span class="steam steam-1"></span>
-                <span class="steam steam-2"></span>
-              </div>
-              <div class="cafe-bean"></div>
-              <div class="cafe-latte-ring"></div>
-            </div>
             <div class="hero-content">
-              <div class="hero-kicker">BYTEBREW, EST. 2018</div>
+              <div class="hero-kicker">CFE RITUAL CAFE, EST. 2026</div>
               <h1 class="hero-title">CRAFTED<br />FOR THE<br />OBSESSED.</h1>
               <p class="hero-subtitle">Small-batch brews. Artisan food. Slow mornings. Unapologetic craft.</p>
               <div class="hero-actions">
                 <a class="primary-btn focus-ring" href="menu.html">Explore Menu</a>
-                <a class="secondary-btn focus-ring" href="atmosphere.html">Our Story</a>
+                <a class="secondary-btn focus-ring" href="#story">Our Story</a>
               </div>
             </div>
             <div class="scroll-indicator" aria-hidden="true">
@@ -108,6 +95,37 @@
             </div>
           </section>
 
+          <section class="main-section story-showcase" id="story" aria-label="Our story section">
+            <div class="story-grid">
+              <div class="story-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=80"
+                  alt="CFE Ritual Cafe interior"
+                  loading="lazy"
+                />
+                <div class="story-badge">
+                  <strong>Best Indie Cafe 2026</strong>
+                  <span>Pune Culinary Collective Awards</span>
+                </div>
+              </div>
+              <div class="story-copy-wrap">
+                <p class="story-kicker">Our Story</p>
+                <h2>Built for <em>Makers</em>, Dreamers and Night Owls</h2>
+                <p>
+                  CFE Ritual Cafe began in Pune with one manual machine and a simple goal: make every brew feel personal.
+                  Today we pair high-precision coffee with chef-led plates, fast Wi-Fi, and spaces designed for both deep work
+                  and long conversations.
+                </p>
+                <ul class="story-highlights">
+                  <li><strong>500 Mbps Wi-Fi</strong><span>Fast, stable, always-on connectivity.</span></li>
+                  <li><strong>Ethically Sourced</strong><span>Single-origin beans with transparent sourcing.</span></li>
+                  <li><strong>Power Everywhere</strong><span>Comfortable seating and sockets across zones.</span></li>
+                  <li><strong>Open Late</strong><span>Till 1 AM on selected weekends.</span></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
           <!-- BRAND IDENTITY -->
           <section class="main-section brand" id="brand" aria-label="Brand identity section">
             <div class="brand-title-wrap">
@@ -121,12 +139,12 @@
                 <span>COMMUNITY</span>
                 <span>COPPER WARMTH</span>
                 <span>RITUAL</span>
-                <span>BYTEBREW</span>
+                <span>CFE RITUAL</span>
               </div>
             </div>
 
             <div class="brand-logo-zone">
-              <svg class="brand-monogram" viewBox="0 0 320 220" aria-label="ByteBrew monogram">
+              <svg class="brand-monogram" viewBox="0 0 320 220" aria-label="CFE monogram">
                 <path d="M64 38C35 38 24 62 24 110s11 72 40 72h45" />
                 <path d="M132 38v144m0-144h94m-94 72h70" />
                 <path d="M238 38v144m0-144h58m-58 72h46m-46 72h58" />
@@ -166,7 +184,7 @@
           </section>
 
           <!-- PRODUCT / MENU -->
-          <section class="main-section rings" id="rings" aria-label="ByteBrew menu section">
+          <section class="main-section rings" id="rings" aria-label="CFE menu section">
             <div class="rings-header">
               <h2 class="rings-title">FOOD + BREW</h2>
             </div>
@@ -174,37 +192,49 @@
               <div class="rings-carousel">
                 <article class="ring-card" aria-label="Midnight Bloom espresso">
                   <div class="card-highlight" aria-hidden="true"></div>
-                  <div class="ring-card-media media-espresso" aria-hidden="true">BREW</div>
+                  <div class="ring-card-media media-espresso" role="img" aria-label="Espresso shot photo">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80" alt="Espresso shot in cup" loading="lazy" />
+                    <span class="ring-media-label">Espresso</span>
+                  </div>
                   <h3>Midnight Bloom Espresso</h3>
                   <p>Dark cacao, black cherry, and velvet finish for focused evenings.</p>
-                  <p class="card-price">$14</p>
+                  <p class="card-price">Rs. 420</p>
                 </article>
                 <article class="ring-card" aria-label="Copper Dawn cold brew">
                   <div class="card-highlight" aria-hidden="true"></div>
-                  <div class="ring-card-media media-coldbrew" aria-hidden="true">COLD</div>
+                  <div class="ring-card-media media-coldbrew" role="img" aria-label="Cold brew glass photo">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Cold brew in glass with ice" loading="lazy" />
+                    <span class="ring-media-label">Cold Brew</span>
+                  </div>
                   <h3>Copper Dawn Cold Brew</h3>
                   <p>Orange peel, toasted almond, and caramel body over crystal ice.</p>
-                  <p class="card-price">$12</p>
+                  <p class="card-price">Rs. 360</p>
                 </article>
                 <article class="ring-card" aria-label="Farmer's Toast food">
                   <div class="card-highlight" aria-hidden="true"></div>
-                  <div class="ring-card-media media-croissant" aria-hidden="true">FOOD</div>
+                  <div class="ring-card-media media-croissant" role="img" aria-label="Chef plate photo">
+                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1200&q=80" alt="Gourmet toast plate" loading="lazy" />
+                    <span class="ring-media-label">Chef Plate</span>
+                  </div>
                   <h3>Farmer's Toast Plate</h3>
                   <p>Sourdough, smoked ricotta, roasted tomato, and herb olive crumble.</p>
-                  <p class="card-price">$16</p>
+                  <p class="card-price">Rs. 490</p>
                 </article>
                 <article class="ring-card" aria-label="Sunlit ritual dessert">
                   <div class="card-highlight" aria-hidden="true"></div>
-                  <div class="ring-card-media media-dessert" aria-hidden="true">DESSERT</div>
+                  <div class="ring-card-media media-dessert" role="img" aria-label="Cafe dessert photo">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1200&q=80" alt="Dessert slice on plate" loading="lazy" />
+                    <span class="ring-media-label">Dessert</span>
+                  </div>
                   <h3>Sunlit Ritual Dessert</h3>
                   <p>Stone-fruit tart with burnt honey cream and warm spice finish.</p>
-                  <p class="card-price">$13</p>
+                  <p class="card-price">Rs. 390</p>
                 </article>
               </div>
             </div>
 
             <div class="ring-features-wrap">
-              <ul class="ring-features" aria-label="ByteBrew quality highlights">
+              <ul class="ring-features" aria-label="CFE quality highlights">
                 <li>Traceable coffee beans</li>
                 <li>Chef-driven food menu</li>
                 <li>Zero compromise craft</li>
@@ -225,7 +255,7 @@
                   <li>Drink: espresso, pour-over, cold brew</li>
                   <li>Plate: savory toast or dessert pairing</li>
                 </ul>
-                <a class="primary-btn" href="visit.html">Customize Your Table</a>
+                <button class="primary-btn" type="button" id="openBrewCustomizer">Customize Your Table</button>
               </aside>
             </div>
           </section>
@@ -290,11 +320,60 @@
           </section>
         </main>
 
-        <footer class="site-footer">ByteBrew - Crafted mornings, deliberate nights.</footer>
+        <footer class="site-footer">CFE Ritual Cafe - Crafted mornings, deliberate nights.</footer>
       </div>
     </div>
 
     <div class="trail-cursor" aria-hidden="true"></div>
+
+    <div class="brew-modal" id="brewModal" aria-hidden="true" role="dialog" aria-label="Build your own brew">
+      <div class="brew-modal-backdrop" data-close-brew-modal></div>
+      <div class="brew-modal-panel">
+        <button class="brew-modal-close" type="button" aria-label="Close customizer" data-close-brew-modal>Close</button>
+        <h2>Build Your Own Brew</h2>
+        <p class="brew-modal-sub">Customize your perfect cup and get an instant total.</p>
+
+        <div class="brew-grid">
+          <div class="brew-col">
+            <h3>1. Base</h3>
+            <button class="brew-option active" data-group="base" data-price="150">Espresso (Rs. 150)</button>
+            <button class="brew-option" data-group="base" data-price="130">Americano (Rs. 130)</button>
+            <button class="brew-option" data-group="base" data-price="120">Matcha (Rs. 120)</button>
+            <button class="brew-option" data-group="base" data-price="100">Cold Brew (Rs. 100)</button>
+          </div>
+
+          <div class="brew-col">
+            <h3>2. Milk</h3>
+            <button class="brew-option active" data-group="milk" data-price="0">Regular (Rs. 0)</button>
+            <button class="brew-option" data-group="milk" data-price="40">Oat Milk (+Rs. 40)</button>
+            <button class="brew-option" data-group="milk" data-price="35">Coconut (+Rs. 35)</button>
+            <button class="brew-option" data-group="milk" data-price="30">Almond (+Rs. 30)</button>
+          </div>
+
+          <div class="brew-col">
+            <h3>3. Syrup</h3>
+            <button class="brew-option active" data-group="syrup" data-price="0">None (Rs. 0)</button>
+            <button class="brew-option" data-group="syrup" data-price="30">Vanilla (+Rs. 30)</button>
+            <button class="brew-option" data-group="syrup" data-price="30">Caramel (+Rs. 30)</button>
+            <button class="brew-option" data-group="syrup" data-price="35">Hazelnut (+Rs. 35)</button>
+          </div>
+
+          <div class="brew-col">
+            <h3>4. Extras</h3>
+            <button class="brew-option active" data-group="extra" data-price="0">None (Rs. 0)</button>
+            <button class="brew-option" data-group="extra" data-price="40">Whipped Cream (+Rs. 40)</button>
+            <button class="brew-option" data-group="extra" data-price="35">Cold Foam (+Rs. 35)</button>
+            <button class="brew-option" data-group="extra" data-price="25">Extra Shot (+Rs. 25)</button>
+          </div>
+        </div>
+
+        <div class="brew-total-wrap">
+          <p>Your Brew Total</p>
+          <strong id="brewTotal">Rs. 150</strong>
+          <a class="primary-btn" href="visit.html">Order This Brew</a>
+        </div>
+      </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>

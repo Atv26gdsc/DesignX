@@ -114,10 +114,11 @@
   initCardStaggerTimelines();
   initFlipCards();
   initVisitPageEnhancements();
+  initReservationForm();
+  initBrewCustomizer();
 
   if (!prefersReducedMotion) {
     initSmoothScroller();
-    initHeroParticles(isMobile ? 15 : 40);
 
     initLogoDraw();
     initNavLinkChars();
@@ -129,7 +130,91 @@
     initAtmosphere();
     initFinalCta();
     initChevronLoop();
-    init3DDecor();
+  }
+
+  function initReservationForm() {
+    const form = document.querySelector("#reserveForm");
+    const message = document.querySelector("#reserveMessage");
+    if (!form || !message) {
+      return;
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const data = new FormData(form);
+      const name = (data.get("name") || "Guest").toString();
+      const date = (data.get("date") || "selected date").toString();
+      const time = (data.get("time") || "selected time").toString();
+      const guests = (data.get("guests") || "selected guests").toString();
+
+      message.textContent = `Reservation request saved for ${name} on ${date} at ${time} for ${guests} guests. Our team will contact you shortly.`;
+      form.reset();
+    });
+  }
+
+  function initBrewCustomizer() {
+    const openBtn = document.querySelector("#openBrewCustomizer");
+    const modal = document.querySelector("#brewModal");
+    const closeTargets = document.querySelectorAll("[data-close-brew-modal]");
+    const options = document.querySelectorAll(".brew-option");
+    const totalEl = document.querySelector("#brewTotal");
+
+    if (!openBtn || !modal || !options.length || !totalEl) {
+      return;
+    }
+
+    function updateTotal() {
+      const selected = modal.querySelectorAll(".brew-option.active");
+      let total = 0;
+      selected.forEach(function (option) {
+        total += Number(option.dataset.price || 0);
+      });
+      totalEl.textContent = `Rs. ${total}`;
+    }
+
+    openBtn.addEventListener("click", function () {
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      updateTotal();
+    });
+
+    closeTargets.forEach(function (node) {
+      node.addEventListener("click", function () {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      });
+    });
+
+    modal.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+    });
+
+    options.forEach(function (option) {
+      option.addEventListener("click", function () {
+        const group = option.dataset.group;
+        if (!group) {
+          return;
+        }
+
+        const peers = modal.querySelectorAll(`.brew-option[data-group="${group}"]`);
+        peers.forEach(function (peer) {
+          peer.classList.remove("active");
+        });
+        option.classList.add("active");
+        updateTotal();
+      });
+    });
   }
 
   function init3DDecor() {

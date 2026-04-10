@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ByteBrew | Visit</title>
+    <title>CFE Ritual Cafe | Visit</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,8 +17,8 @@
   <body>
     <header class="site-header scrolled" aria-label="Main navigation">
       <div class="nav-inner">
-        <a href="index.html" class="logo-link" aria-label="ByteBrew home">
-          <span class="logo-word">BYTEBREW</span>
+        <a href="index.html" class="logo-link" aria-label="CFE Ritual Cafe home">
+          <span class="logo-word">CFE RITUAL</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
           <a class="nav-link" href="events.html"><span>EVENTS</span></a>
@@ -55,19 +55,54 @@
 
     <main class="page-shell">
       <section class="page-hero">
-        <div class="decor-3d" aria-hidden="true">
-          <div class="cafe-cup">
-            <span class="cup-body"></span>
-            <span class="cup-handle"></span>
-            <span class="cup-plate"></span>
-            <span class="steam steam-1"></span>
-            <span class="steam steam-2"></span>
-          </div>
-        </div>
-        <h1>Visit ByteBrew</h1>
+        <h1>Visit CFE Ritual Cafe</h1>
         <p>
-          Book a table, taste our rotating brew flights, and experience the full ByteBrew ritual in the heart of the city.
+          Book a table, taste our rotating brew flights, and experience the full CFE ritual in the heart of the city.
         </p>
+      </section>
+
+      <section class="reserve-timeline-section" aria-label="Reservation form">
+        <h2 class="reserve-timeline-title">Make A Reservation</h2>
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="reserve-form-grid">
+            <label>
+              Full Name
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" required placeholder="+91 98XXXXXX" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="you@example.com" />
+            </label>
+            <label>
+              Date
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Time
+              <input type="time" name="time" required />
+            </label>
+            <label>
+              Guests
+              <select name="guests" required>
+                <option value="">Select guests</option>
+                <option>1-2</option>
+                <option>3-4</option>
+                <option>5-6</option>
+                <option>7+</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Note
+            <textarea name="note" rows="3" placeholder="Any custom brew, food, or seating preference?"></textarea>
+          </label>
+          <button class="primary-btn" type="submit">Confirm Reservation</button>
+          <p id="reserveMessage" class="reserve-message" aria-live="polite"></p>
+        </form>
       </section>
 
       <section class="reserve-carousel-section" aria-label="Reserve experience carousel">
@@ -131,7 +166,7 @@
             <span class="media-label">Call</span>
           </div>
           <h3>Reservations</h3>
-          <p>Email: reservations@bytebrew.com<br />Phone: +1 (555) 018-7321</p>
+          <p>Email: reservations@cferitualcafe.com<br />Phone: +91 98765 43210</p>
         </article>
         <article class="page-card">
           <div class="page-card-media media-dessert" role="img" aria-label="Tasting flight photo">
