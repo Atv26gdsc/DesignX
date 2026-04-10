@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ByteBrew | Visit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header scrolled" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="index.html" class="logo-link" aria-label="ByteBrew home">
+          <span class="logo-word">BYTEBREW</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="events.html"><span>EVENTS</span></a>
+          <a class="nav-link" href="menu.html"><span>MENU</span></a>
+          <a class="nav-link" href="atmosphere.html"><span>ATMOSPHERE</span></a>
+          <a class="nav-link" href="visit.html"><span>VISIT</span></a>
+        </nav>
+        <a class="nav-cta" href="visit.html" data-magnetic="15">Reserve a Table -></a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Open mobile menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          type="button"
+        >
+          <span class="menu-icon" aria-hidden="true">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <aside class="mobile-overlay" id="mobileMenu" aria-label="Mobile menu">
+      <ul class="mobile-links">
+        <li><a class="mobile-link" href="events.html">Events</a></li>
+        <li><a class="mobile-link" href="menu.html">Menu</a></li>
+        <li><a class="mobile-link" href="atmosphere.html">Atmosphere</a></li>
+        <li><a class="mobile-link" href="visit.html">Visit</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-shell">
+      <section class="page-hero">
+        <div class="decor-3d" aria-hidden="true">
+          <div class="cafe-cup">
+            <span class="cup-body"></span>
+            <span class="cup-handle"></span>
+            <span class="cup-plate"></span>
+            <span class="steam steam-1"></span>
+            <span class="steam steam-2"></span>
+          </div>
+        </div>
+        <h1>Visit ByteBrew</h1>
+        <p>
+          Book a table, taste our rotating brew flights, and experience the full ByteBrew ritual in the heart of the city.
+        </p>
+      </section>
+
+      <section class="reserve-carousel-section" aria-label="Reserve experience carousel">
+        <div class="swiper reserve-swiper">
+          <div class="swiper-wrapper">
+            <article class="swiper-slide reserve-slide">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80" alt="Specialty coffee being poured" loading="lazy" />
+              <div class="reserve-slide-caption">
+                <h3>Front Bar Ritual</h3>
+                <p>Watch precision brew service from seat-side tasting counters.</p>
+              </div>
+            </article>
+            <article class="swiper-slide reserve-slide">
+              <img src="https://images.unsplash.com/photo-1442975631115-c4f7b05b4a2c?auto=format&fit=crop&w=1400&q=80" alt="Cafe table setup with pastries" loading="lazy" />
+              <div class="reserve-slide-caption">
+                <h3>Chef Pairings</h3>
+                <p>Reserve curated food and beverage pairings for your table.</p>
+              </div>
+            </article>
+            <article class="swiper-slide reserve-slide">
+              <img src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05?auto=format&fit=crop&w=1400&q=80" alt="Coffee tasting flight setup" loading="lazy" />
+              <div class="reserve-slide-caption">
+                <h3>Tasting Flight</h3>
+                <p>Daily guided flights by profile, origin, and roast expression.</p>
+              </div>
+            </article>
+            <article class="swiper-slide reserve-slide">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="Premium cafe interior dining area" loading="lazy" />
+              <div class="reserve-slide-caption">
+                <h3>Golden Hour Seating</h3>
+                <p>Window and lounge seats available for evening reservations.</p>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-button-prev" aria-label="Previous slide"></div>
+          <div class="swiper-button-next" aria-label="Next slide"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <section class="page-grid" aria-label="Visit details">
+        <article class="page-card">
+          <div class="page-card-media media-space" role="img" aria-label="Cafe location photo">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=80" alt="Cafe exterior in city lane" loading="lazy" />
+            <span class="media-label">Map</span>
+          </div>
+          <h3>Address</h3>
+          <p>JM Road, Pune, Maharashtra</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-espresso" role="img" aria-label="Cafe opening hours photo">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Coffee service during opening hours" loading="lazy" />
+            <span class="media-label">Hours</span>
+          </div>
+          <h3>Hours</h3>
+          <p>Mon-Fri: 7:00-21:00<br />Sat-Sun: 8:00-23:00</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-coldbrew" role="img" aria-label="Reservations call photo">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Coffee and phone on table for reservation" loading="lazy" />
+            <span class="media-label">Call</span>
+          </div>
+          <h3>Reservations</h3>
+          <p>Email: reservations@bytebrew.com<br />Phone: +1 (555) 018-7321</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-dessert" role="img" aria-label="Tasting flight photo">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80" alt="Coffee tasting flight cups" loading="lazy" />
+            <span class="media-label">Tasting</span>
+          </div>
+          <h3>Experience Flights</h3>
+          <p>Daily guided flights at 10:00, 14:00, and 19:00. Limited seats.</p>
+        </article>
+      </section>
+
+      <section class="reserve-timeline-section" aria-label="Reservation timeline">
+        <h2 class="reserve-timeline-title">Reserve Table Timeline</h2>
+        <ul class="timeline-list">
+          <li class="timeline-item">
+            <div class="timeline-time">T-24h</div>
+            <div class="timeline-content">
+              <h3>Choose Your Experience</h3>
+              <p>Select bar seating, lounge table, or guided tasting flight when booking.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-time">T-12h</div>
+            <div class="timeline-content">
+              <h3>Personalize Pairings</h3>
+              <p>Our team confirms food pairings and dietary preferences before arrival.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-time">T-0h</div>
+            <div class="timeline-content">
+              <h3>Arrive and Brew</h3>
+              <p>Get welcomed with a warm tasting note card and first pour recommendation.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-time">+30m</div>
+            <div class="timeline-content">
+              <h3>Chef and Roast Sync</h3>
+              <p>Enjoy coordinated rounds of signature drinks and plated cafe dishes.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="page-hero" style="padding-top: 0">
+        <a class="primary-btn" href="index.html#visit">Return to homepage</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">Need details first? Check our <a href="events.html">event lineup</a>.</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

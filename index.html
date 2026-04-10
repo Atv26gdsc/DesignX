@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ByteBrew | Crafted for the Obsessed</title>
+    <meta
+      name="description"
+      content="ByteBrew is a premium coffee and food studio built around signature brews, artisan plates, and immersive atmosphere."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="index.html" class="logo-link" aria-label="ByteBrew home">
+          <span class="logo-word">BYTEBREW</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="events.html"><span>EVENTS</span></a>
+          <a class="nav-link" href="#rings"><span>MENU</span></a>
+          <a class="nav-link" href="#atmosphere"><span>ATMOSPHERE</span></a>
+          <a class="nav-link" href="visit.html"><span>VISIT</span></a>
+        </nav>
+
+        <a class="nav-cta focus-ring" href="visit.html" data-magnetic="15">Reserve a Table -></a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Open mobile menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          type="button"
+        >
+          <span class="menu-icon" aria-hidden="true">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <aside class="mobile-overlay" id="mobileMenu" aria-label="Mobile menu">
+      <ul class="mobile-links">
+        <li><a class="mobile-link" href="events.html">Events</a></li>
+        <li><a class="mobile-link" href="menu.html">Menu</a></li>
+        <li><a class="mobile-link" href="atmosphere.html">Atmosphere</a></li>
+        <li><a class="mobile-link" href="visit.html">Visit</a></li>
+      </ul>
+    </aside>
+
+    <canvas class="particle-canvas" aria-hidden="true"></canvas>
+
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <main id="main-content">
+          <!-- HERO -->
+          <section class="main-section hero" id="hero" aria-label="Hero section">
+            <svg class="grain-layer" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+              <filter id="noiseFilter">
+                <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" stitchTiles="stitch" />
+              </filter>
+              <rect width="100%" height="100%" filter="url(#noiseFilter)" opacity="0.35"></rect>
+            </svg>
+            <div class="hero-atmosphere" data-speed="0.8" aria-hidden="true"></div>
+            <div class="decor-3d" aria-hidden="true">
+              <div class="cafe-cup">
+                <span class="cup-body"></span>
+                <span class="cup-handle"></span>
+                <span class="cup-plate"></span>
+                <span class="steam steam-1"></span>
+                <span class="steam steam-2"></span>
+              </div>
+              <div class="cafe-bean"></div>
+              <div class="cafe-latte-ring"></div>
+            </div>
+            <div class="hero-content">
+              <div class="hero-kicker">BYTEBREW, EST. 2018</div>
+              <h1 class="hero-title">CRAFTED<br />FOR THE<br />OBSESSED.</h1>
+              <p class="hero-subtitle">Small-batch brews. Artisan food. Slow mornings. Unapologetic craft.</p>
+              <div class="hero-actions">
+                <a class="primary-btn focus-ring" href="menu.html">Explore Menu</a>
+                <a class="secondary-btn focus-ring" href="atmosphere.html">Our Story</a>
+              </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  d="M6 8l6 7 6-7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </section>
+
+          <!-- BRAND IDENTITY -->
+          <section class="main-section brand" id="brand" aria-label="Brand identity section">
+            <div class="brand-title-wrap">
+              <h2 class="brand-title">A BRAND BUILT ON RITUAL</h2>
+            </div>
+            <div class="marquee" role="presentation">
+              <div class="marquee-track">
+                <span>SINGLE ORIGIN</span>
+                <span>HAND-POURED</span>
+                <span>SLOW CRAFT</span>
+                <span>COMMUNITY</span>
+                <span>COPPER WARMTH</span>
+                <span>RITUAL</span>
+                <span>BYTEBREW</span>
+              </div>
+            </div>
+
+            <div class="brand-logo-zone">
+              <svg class="brand-monogram" viewBox="0 0 320 220" aria-label="ByteBrew monogram">
+                <path d="M64 38C35 38 24 62 24 110s11 72 40 72h45" />
+                <path d="M132 38v144m0-144h94m-94 72h70" />
+                <path d="M238 38v144m0-144h58m-58 72h46m-46 72h58" />
+              </svg>
+            </div>
+
+            <p class="brand-copy" aria-label="Brand statement">
+              <span class="word">Every</span>
+              <span class="word">brew</span>
+              <span class="word">begins</span>
+              <span class="word">as</span>
+              <span class="word">a</span>
+              <span class="word">conversation</span>
+              <span class="word">between</span>
+              <span class="word">farmer,</span>
+              <span class="word">roaster,</span>
+              <span class="word">and</span>
+              <span class="word">you.</span>
+            </p>
+
+            <div class="motion-path-wrap" aria-hidden="true">
+              <svg class="motion-path" viewBox="0 0 820 130" preserveAspectRatio="none">
+                <path
+                  id="brandMotionPath"
+                  d="M15 92 C 160 8, 260 120, 412 60 S 666 18, 806 82"
+                  fill="none"
+                  stroke="rgba(28,10,0,0.35)"
+                  stroke-width="2"
+                  stroke-dasharray="5 7"
+                />
+              </svg>
+              <div class="ring-traveler">
+                <span class="traveler-steam s1"></span>
+                <span class="traveler-steam s2"></span>
+              </div>
+            </div>
+          </section>
+
+          <!-- PRODUCT / MENU -->
+          <section class="main-section rings" id="rings" aria-label="ByteBrew menu section">
+            <div class="rings-header">
+              <h2 class="rings-title">FOOD + BREW</h2>
+            </div>
+            <div class="rings-pin">
+              <div class="rings-carousel">
+                <article class="ring-card" aria-label="Midnight Bloom espresso">
+                  <div class="card-highlight" aria-hidden="true"></div>
+                  <div class="ring-card-media media-espresso" aria-hidden="true">BREW</div>
+                  <h3>Midnight Bloom Espresso</h3>
+                  <p>Dark cacao, black cherry, and velvet finish for focused evenings.</p>
+                  <p class="card-price">$14</p>
+                </article>
+                <article class="ring-card" aria-label="Copper Dawn cold brew">
+                  <div class="card-highlight" aria-hidden="true"></div>
+                  <div class="ring-card-media media-coldbrew" aria-hidden="true">COLD</div>
+                  <h3>Copper Dawn Cold Brew</h3>
+                  <p>Orange peel, toasted almond, and caramel body over crystal ice.</p>
+                  <p class="card-price">$12</p>
+                </article>
+                <article class="ring-card" aria-label="Farmer's Toast food">
+                  <div class="card-highlight" aria-hidden="true"></div>
+                  <div class="ring-card-media media-croissant" aria-hidden="true">FOOD</div>
+                  <h3>Farmer's Toast Plate</h3>
+                  <p>Sourdough, smoked ricotta, roasted tomato, and herb olive crumble.</p>
+                  <p class="card-price">$16</p>
+                </article>
+                <article class="ring-card" aria-label="Sunlit ritual dessert">
+                  <div class="card-highlight" aria-hidden="true"></div>
+                  <div class="ring-card-media media-dessert" aria-hidden="true">DESSERT</div>
+                  <h3>Sunlit Ritual Dessert</h3>
+                  <p>Stone-fruit tart with burnt honey cream and warm spice finish.</p>
+                  <p class="card-price">$13</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="ring-features-wrap">
+              <ul class="ring-features" aria-label="ByteBrew quality highlights">
+                <li>Traceable coffee beans</li>
+                <li>Chef-driven food menu</li>
+                <li>Zero compromise craft</li>
+              </ul>
+
+              <aside class="custom-brew-card" aria-label="Build your own experience">
+                <div class="custom-brew-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+                    alt="Cafe table with drinks and plates"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Build Your Own Brew + Plate</h3>
+                <p>Choose roast profile, milk texture, sweetness level, and chef pairing in one personalized reservation.</p>
+                <ul class="custom-brew-points" aria-label="Custom options">
+                  <li>Roast: bright, balanced, bold</li>
+                  <li>Drink: espresso, pour-over, cold brew</li>
+                  <li>Plate: savory toast or dessert pairing</li>
+                </ul>
+                <a class="primary-btn" href="visit.html">Customize Your Table</a>
+              </aside>
+            </div>
+          </section>
+
+          <!-- ATMOSPHERE -->
+          <section class="main-section atmosphere" id="atmosphere" aria-label="Atmosphere section">
+            <div class="atmo-row">
+              <div class="atmo-image" data-lag="0.3" aria-hidden="true">
+                <img
+                  class="inner"
+                  src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1400&q=80"
+                  alt="Sunlit cafe seating"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="atmo-text" data-lag="0.1">The room breathes in copper and quiet, with every table tuned for conversation.</blockquote>
+            </div>
+            <div class="atmo-row">
+              <div class="atmo-image" data-lag="0.3" aria-hidden="true">
+                <img
+                  class="inner"
+                  src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1400&q=80"
+                  alt="Barista preparing coffee"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="atmo-text" data-lag="0.1">Our bar is choreography: measured pours, warm steam, and no wasted motion.</blockquote>
+            </div>
+            <div class="atmo-row">
+              <div class="atmo-image" data-lag="0.3" aria-hidden="true">
+                <img
+                  class="inner"
+                  src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=80"
+                  alt="Evening cafe ambience"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="atmo-text" data-lag="0.1">From dawn playlists to evening glow, the space is made for repeat rituals.</blockquote>
+            </div>
+            <div class="atmo-strip" aria-label="Interactive image strip">
+              <div class="atmo-strip-content">
+                <h3>Brew Lab Tasting Window</h3>
+                <p>Book a 45-minute guided custom brew session with seasonal plate recommendations from our bar + kitchen team.</p>
+                <a class="secondary-btn" href="visit.html">Reserve Brew Lab</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- FINAL CTA -->
+          <section class="main-section final-cta" id="visit" aria-label="Visit call to action">
+            <div class="final-content">
+              <h2 class="final-title">VISIT US.</h2>
+              <svg class="final-underline" viewBox="0 0 500 70" aria-hidden="true">
+                <path d="M10 38 C 130 62, 278 8, 490 40" />
+              </svg>
+              <p class="final-copy">JM Road, Pune, Maharashtra</p>
+              <p class="final-copy">Mon-Fri 7:00-21:00 | Sat-Sun 8:00-23:00</p>
+              <div class="final-actions">
+                <button class="ghost-btn to-top-btn" type="button" data-magnetic="15">FIND US -></button>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="site-footer">ByteBrew - Crafted mornings, deliberate nights.</footer>
+      </div>
+    </div>
+
+    <div class="trail-cursor" aria-hidden="true"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/MotionPathPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap-trial@3.12.5/dist/ScrollSmoother.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap-trial@3.12.5/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

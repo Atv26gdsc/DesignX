@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ByteBrew | Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header scrolled" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="index.html" class="logo-link" aria-label="ByteBrew home">
+          <span class="logo-word">BYTEBREW</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="events.html"><span>EVENTS</span></a>
+          <a class="nav-link" href="menu.html"><span>MENU</span></a>
+          <a class="nav-link" href="atmosphere.html"><span>ATMOSPHERE</span></a>
+          <a class="nav-link" href="visit.html"><span>VISIT</span></a>
+        </nav>
+        <a class="nav-cta" href="visit.html" data-magnetic="15">Reserve a Table -></a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Open mobile menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          type="button"
+        >
+          <span class="menu-icon" aria-hidden="true">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <aside class="mobile-overlay" id="mobileMenu" aria-label="Mobile menu">
+      <ul class="mobile-links">
+        <li><a class="mobile-link" href="events.html">Events</a></li>
+        <li><a class="mobile-link" href="menu.html">Menu</a></li>
+        <li><a class="mobile-link" href="atmosphere.html">Atmosphere</a></li>
+        <li><a class="mobile-link" href="visit.html">Visit</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-shell">
+      <section class="page-hero">
+        <div class="decor-3d" aria-hidden="true">
+          <div class="cafe-cup">
+            <span class="cup-body"></span>
+            <span class="cup-handle"></span>
+            <span class="cup-plate"></span>
+            <span class="steam steam-1"></span>
+            <span class="steam steam-2"></span>
+          </div>
+          <div class="cafe-bean"></div>
+        </div>
+        <h1>The Signature Food + Brew Menu</h1>
+        <p>
+          Every item is calibrated for flavor clarity and story. Choose by brew profile, food pairing, and finish. All items
+          are available for dine-in and curated takeaway.
+        </p>
+        <a class="primary-btn" href="visit.html">Book a tasting slot</a>
+      </section>
+
+      <section class="page-grid" aria-label="Menu grid">
+        <article class="page-card">
+          <div class="page-card-media media-espresso" role="img" aria-label="Espresso cup photo">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80" alt="Fresh espresso shot in ceramic cup" loading="lazy" />
+            <span class="media-label">Espresso</span>
+          </div>
+          <h2>Midnight Bloom Espresso</h2>
+          <p>Colombia + Ethiopia blend with cacao nib, fig jam, and velvet mouthfeel.</p>
+          <p class="card-price">$14</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-coldbrew" role="img" aria-label="Cold brew beverage photo">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Iced cold brew in glass" loading="lazy" />
+            <span class="media-label">Cold Brew</span>
+          </div>
+          <h2>Copper Dawn Cold Brew</h2>
+          <p>Washed Kenya profile with citrus peel, toffee sweetness, and floral lift.</p>
+          <p class="card-price">$12</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-croissant" role="img" aria-label="Cafe toast plate photo">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1200&q=80" alt="Toast and brunch plate on cafe table" loading="lazy" />
+            <span class="media-label">Signature Food</span>
+          </div>
+          <h2>Farmer's Toast Plate</h2>
+          <p>Sourdough toast, smoked ricotta, roasted tomatoes, and herb olive crumble.</p>
+          <p class="card-price">$16</p>
+        </article>
+        <article class="page-card">
+          <div class="page-card-media media-dessert" role="img" aria-label="Cafe dessert photo">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1200&q=80" alt="Cake dessert with coffee pairing" loading="lazy" />
+            <span class="media-label">Dessert</span>
+          </div>
+          <h2>Sunlit Ritual Dessert</h2>
+          <p>Caramel tart with apricot glaze and a warm almond cream finish.</p>
+          <p class="card-price">$13</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">Explore more: <a href="index.html">Home</a> | <a href="atmosphere.html">Atmosphere</a></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
