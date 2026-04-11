@@ -734,7 +734,7 @@ button {
 .rings {
   background: var(--espresso);
   color: var(--cream);
-  padding: 90px 0 100px;
+  padding: 90px 0 68px;
 }
 
 .rings-header {
@@ -869,9 +869,56 @@ button {
   align-items: start;
 }
 
+.ring-feature-column {
+  display: grid;
+  gap: 24px;
+}
+
 .ring-features-wrap .ring-features {
   margin: 0;
   padding: 0;
+}
+
+.ring-story-card {
+  border: 1px solid rgba(245, 236, 215, 0.18);
+  border-radius: 20px;
+  padding: 22px 22px 18px;
+  background: linear-gradient(155deg, rgba(62, 25, 9, 0.86), rgba(29, 11, 4, 0.96));
+}
+
+.ring-story-card h3 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.5rem, 2.3vw, 2.1rem);
+  line-height: 1.05;
+}
+
+.ring-story-card p {
+  margin: 10px 0 0;
+  color: rgba(245, 236, 215, 0.87);
+  font-size: 1.02rem;
+  max-width: 58ch;
+}
+
+.ring-story-stats {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.ring-story-stats li {
+  color: rgba(245, 236, 215, 0.92);
+  font-size: 0.99rem;
+  letter-spacing: 0.01em;
+}
+
+.ring-story-stats strong {
+  display: inline-block;
+  min-width: 42px;
+  color: var(--copper);
+  font-size: 1.08rem;
 }
 
 .custom-brew-card {

@@ -806,20 +806,28 @@
     }
 
     if (!isMobile) {
-      const maxX = () => -(carousel.scrollWidth - window.innerWidth + 40);
+      const travelDistance = () => Math.max(0, carousel.scrollWidth - window.innerWidth + 40);
 
-      gsap.to(carousel, {
-        x: maxX,
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".rings-pin",
-          start: "top top",
-          end: "+=500",
-          pin: true,
-          scrub: 1,
-          invalidateOnRefresh: true
-        }
-      });
+      if (travelDistance() > 0) {
+        gsap.to(carousel, {
+          x: function () {
+            return -travelDistance();
+          },
+          ease: "none",
+          scrollTrigger: {
+            trigger: ".rings-pin",
+            start: "top top",
+            end: function () {
+              return "+=" + Math.max(320, travelDistance());
+            },
+            pin: true,
+            scrub: 1,
+            invalidateOnRefresh: true
+          }
+        });
+      } else {
+        gsap.set(carousel, { x: 0 });
+      }
 
       makeCarouselDraggable(carousel);
 
@@ -878,7 +886,7 @@
       if (event && typeof event.pointerId === "number") {
         carousel.releasePointerCapture(event.pointerId);
       }
-      const minX = -(carousel.scrollWidth - window.innerWidth + 40);
+      const minX = -Math.max(0, carousel.scrollWidth - window.innerWidth + 40);
       const bounded = Math.max(minX, Math.min(0, currentX()));
       gsap.to(carousel, { x: bounded, duration: 0.55, ease: "power3.out" });
     }

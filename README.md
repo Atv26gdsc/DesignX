@@ -1,10 +1,10 @@
-# CFE Ritual Cafe Website
+# BrewBite Website
 
 A premium multi-page cafe website built with HTML, CSS, and Vanilla JavaScript, featuring cinematic motion, interactive sections, and a custom brew configurator.
 
 ## Project Overview
 
-This project is a judges-ready landing and experience website for CFE Ritual Cafe.
+This project is a judges-ready landing and experience website for BrewBite.
 
 Core goals:
 - Premium visual identity
